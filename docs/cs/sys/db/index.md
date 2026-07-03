@@ -19,3 +19,14 @@ Course Grading Policy（课程成绩评定规则）:
 - Lab & Project (实验和大程) 30%  
 - Exam (考试) 50% 
     - (Open two-page notes, handwriting, with student ID & name)
+
+## 手写笔记
+
+<div class="card file-block" markdown="1">
+<div class="file-icon"><img src="/assets/img/pdf.svg" style="height: 3em;" class="off-glb"></div>
+<div class="file-body">
+<div class="file-title">数据库A4.pdf</div>
+<div class="file-meta">2.0 MiB / 2 P / 2026-07-03</div>
+</div>
+<a class="down-button" target="_blank" href="数据库A4.pdf" markdown="1">:fontawesome-solid-download: 下载</a>
+</div>
