@@ -12,6 +12,10 @@ comments: true
     - 学分：2.0
     - 老师：朱晔
 
+!!! warning
+
+    这份课程笔记 AIGC 含量较高，酌情使用。虽然用肯定是能用的
+
 ## Grading Policy
 
 - Class performance: 10%
