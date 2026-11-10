@@ -65,6 +65,7 @@ nav = [
         "cs/tcs/toc/index.md",
         "cs/tcs/toc/ch1.md",
         "cs/tcs/toc/ch2.md",
+        "cs/tcs/toc/quizzes.md",
       ] },
     ] },
     { "计算机系统" = [
