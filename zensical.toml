@@ -142,6 +142,9 @@ nav = [
       "misc/english_stylistics/phonological.md",
       "misc/english_stylistics/syntactic.md",
     ] },
+    { "应用文体翻译" = [
+      "misc/applied_translation/index.md",
+    ] },
     "misc/mkdocs.md",
     "misc/network_config.md",
     "misc/writing.md",
