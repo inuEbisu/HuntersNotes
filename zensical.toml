@@ -60,6 +60,13 @@ nav = [
         "cs/ds/play_with_ds/index.md",
       ] },
     ] },
+    { "理论计算机科学" = [
+      { "计算理论" = [
+        "cs/tcs/toc/index.md",
+        "cs/tcs/toc/ch1.md",
+        "cs/tcs/toc/ch2.md",
+      ] },
+    ] },
     { "计算机系统" = [
       { "数字逻辑设计" = [
         "cs/sys/digital/index.md",
